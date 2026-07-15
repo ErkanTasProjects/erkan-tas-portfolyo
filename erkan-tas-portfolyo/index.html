@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Erkan Taş | Siyaset Bilimi &amp; Web Geliştirici</title>
+  <meta name="description" content="Erkan Taş — İnönü Üniversitesi Siyaset Bilimi ve Uluslararası İlişkiler öğrencisi, aynı zamanda web geliştirici adayı. Projeler, sertifikalar ve yetkinlikler için kişisel portföy sitesi.">
+  <meta name="keywords" content="Erkan Taş, Siyaset Bilimi, Uluslararası İlişkiler, Web Geliştirici, Portföy, AIHEXA, İnönü Üniversitesi">
+  <meta name="author" content="Erkan Taş">
+  <link rel="canonical" href="index.html">
+
+  <!-- Open Graph / Sosyal Medya Paylaşım Etiketleri -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Erkan Taş | Siyaset Bilimi & Web Geliştirici">
+  <meta property="og:description" content="Siyaset Bilimi ve Uluslararası İlişkiler ile yazılım geliştirmeyi birleştiren kişisel portföy sitesi.">
+  <meta property="og:locale" content="tr_TR">
+
+  <!-- Favicon (basit metin tabanlı) -->
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><rect width=%22100%22 height=%22100%22 rx=%2220%22 fill=%22%230B1E3D%22/><text x=%2250%22 y=%2263%22 font-size=%2244%22 fill=%22%23C9A24B%22 text-anchor=%22middle%22 font-family=%22Georgia%22>ET</text></svg>">
+
+  <!-- Bootstrap 5 -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Bootstrap Icons -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+  <!-- Özel Stil -->
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+<!-- ============== NAVBAR ============== -->
+<nav class="navbar navbar-expand-lg navbar-custom fixed-top">
+  <div class="container">
+    <a class="navbar-brand" href="index.html">
+      <span class="navbar-brand-mark">ET</span> Erkan Taş
+    </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" style="border-color:rgba(247,244,236,.3);">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="mainNav">
+      <ul class="navbar-nav mx-auto mt-3 mt-lg-0">
+        <li class="nav-item"><a class="nav-link" href="index.html">Ana Sayfa</a></li>
+        <li class="nav-item"><a class="nav-link" href="hakkimda.html">Hakkımda</a></li>
+        <li class="nav-item"><a class="nav-link" href="hakkimda.html#egitim">Eğitim</a></li>
+        <li class="nav-item"><a class="nav-link" href="projeler.html">Projeler</a></li>
+        <li class="nav-item"><a class="nav-link" href="projeler.html#iletisim">İletişim</a></li>
+      </ul>
+      <div class="d-flex align-items-center flex-wrap gap-2 mt-3 mt-lg-0">
+        <div class="nav-search">
+          <i class="bi bi-search"></i>
+          <input type="text" id="siteSearch" placeholder="Sitede ara..." autocomplete="off">
+          <div id="searchResults"></div>
+        </div>
+        <div id="authSlot" class="d-flex align-items-center gap-2"></div>
+      </div>
+    </div>
+  </div>
+</nav>
+
+<!-- ============== HERO ============== -->
+<header class="hero">
+  <div class="container">
+    <div class="row align-items-center gy-5">
+      <div class="col-lg-7">
+        <div class="hero-kicker">Kişisel Portföy · 2026</div>
+        <h1>Merhaba, ben <span class="text-gold">Erkan Taş.</span></h1>
+        <p class="lead">
+          <span id="typedRole" class="typed-role"></span>
+        </p>
+        <p class="lead">
+          İnönü Üniversitesi Siyaset Bilimi ve Uluslararası İlişkiler öğrencisiyim.
+          Aynı zamanda web geliştirme ve yazılım alanında kendimi sürekli geliştiriyorum.
+          Amacım, teknolojiyi uluslararası ilişkiler disipliniyle birleştirerek yenilikçi
+          projeler geliştirmek ve sürekli öğrenmeye devam etmektir.
+        </p>
+        <div class="d-flex flex-wrap gap-3 mt-4">
+          <a href="hakkimda.html" class="btn btn-seal">Beni Tanıyın <i class="bi bi-arrow-right ms-1"></i></a>
+          <a href="assets/cv/erkan-tas-cv.pdf" class="btn btn-outline-parchment" download>
+            <i class="bi bi-download me-1"></i> CV İndir
+          </a>
+        </div>
+      </div>
+      <div class="col-lg-5">
+        <!-- Fotoğrafınız hazır olduğunda: assets/img/profile.jpg ekleyip
+             aşağıdaki .seal bloğunu bu yorumun altındaki .hero-photo-frame
+             bloğuyla değiştirebilirsiniz. -->
+        <div class="seal">
+          <div class="seal-core">
+            <span>ET</span>
+            <small>Erkan Taş</small>
+          </div>
+        </div>
+        <!--
+        <div class="hero-photo-frame">
+          <img src="assets/img/profile.jpg" alt="Erkan Taş">
+        </div>
+        -->
+      </div>
+    </div>
+
+    <!-- İSTATİSTİK SAYAÇLARI -->
+    <div class="row stat-row text-center text-lg-start">
+      <div class="col-6 col-lg-3 stat-item mb-4 mb-lg-0">
+        <div class="stat-num"><span data-count="2">0</span>+</div>
+        <div class="stat-label">Aktif Eğitim Programı</div>
+      </div>
+      <div class="col-6 col-lg-3 stat-item mb-4 mb-lg-0">
+        <div class="stat-num"><span data-count="7">0</span></div>
+        <div class="stat-label">Sertifika</div>
+      </div>
+      <div class="col-6 col-lg-3 stat-item">
+        <div class="stat-num"><span data-count="3">0</span></div>
+        <div class="stat-label">Proje</div>
+      </div>
+      <div class="col-6 col-lg-3 stat-item">
+        <div class="stat-num"><span data-count="2">0</span></div>
+        <div class="stat-label">Konuşulan Dil</div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<!-- ============== ÖNE ÇIKANLAR ============== -->
+<section>
+  <div class="container">
+    <div class="text-center mb-5 reveal">
+      <div class="eyebrow justify-content-center">Neler Yapıyorum</div>
+      <h2 class="section-title">İki dünyanın kesişiminde çalışıyorum</h2>
+      <p class="section-sub mx-auto">
+        Uluslararası ilişkiler perspektifini yazılım ve dijital teknolojilerle
+        birleştirerek anlamlı projeler üretmeye çalışıyorum.
+      </p>
+    </div>
+    <div class="row g-4">
+      <div class="col-md-4 reveal">
+        <div class="stamp-card">
+          <div class="stamp-icon"><i class="bi bi-mortarboard"></i></div>
+          <h4>Akademik Birikim</h4>
+          <p class="text-muted mb-0">Siyaset Bilimi ve Uluslararası İlişkiler eğitimimi, güncel
+          küresel meseleleri analiz edebilme becerisiyle destekliyorum.</p>
+        </div>
+      </div>
+      <div class="col-md-4 reveal">
+        <div class="stamp-card">
+          <div class="stamp-icon"><i class="bi bi-code-slash"></i></div>
+          <h4>Yazılım Gelişimi</h4>
+          <p class="text-muted mb-0">HTML, CSS, JavaScript ve Python ile projeler geliştiriyor,
+          web teknolojilerinde kendimi sürekli güncelliyorum.</p>
+        </div>
+      </div>
+      <div class="col-md-4 reveal">
+        <div class="stamp-card">
+          <div class="stamp-icon"><i class="bi bi-rocket-takeoff"></i></div>
+          <h4>Girişimcilik &amp; AR-GE</h4>
+          <p class="text-muted mb-0">AIHEXA bünyesinde proje geliştirme, sosyal medya ve
+          girişimcilik tarafında aktif olarak yer alıyorum.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============== KISA HAKKIMDA + BAĞLANTI ============== -->
+<section class="section-alt">
+  <div class="container">
+    <div class="row align-items-center gy-4">
+      <div class="col-lg-6 reveal">
+        <div class="eyebrow">Hakkımda</div>
+        <h2 class="section-title">Teknolojiyi diplomasiyle buluşturmak</h2>
+        <p class="section-sub">
+          İlgi alanlarım arasında yapay zekâ, web teknolojileri, dijital pazarlama ve
+          uluslararası ilişkiler yer alıyor. Mezuniyet sürecine kadar güçlü bir teknik
+          portföy oluşturmayı ve profesyonel yazılım geliştirme alanında kariyer yapmayı
+          hedefliyorum.
+        </p>
+        <a href="hakkimda.html" class="btn btn-teal">Detaylı Profilim <i class="bi bi-arrow-right ms-1"></i></a>
+      </div>
+      <div class="col-lg-6 reveal">
+        <div class="row g-3">
+          <div class="col-6">
+            <div class="stamp-card">
+              <div class="stamp-icon"><i class="bi bi-award"></i></div>
+              <h4 class="h5">Eğitim</h4>
+              <p class="text-muted small mb-0">İnönü Üniversitesi &amp; Anadolu Üniversitesi</p>
+            </div>
+          </div>
+          <div class="col-6">
+            <div class="stamp-card">
+              <div class="stamp-icon"><i class="bi bi-patch-check"></i></div>
+              <h4 class="h5">Sertifikalar</h4>
+              <p class="text-muted small mb-0">Python, Girişimcilik, Yapay Zekâ ve daha fazlası</p>
+            </div>
+          </div>
+          <div class="col-6">
+            <div class="stamp-card">
+              <div class="stamp-icon"><i class="bi bi-translate"></i></div>
+              <h4 class="h5">Diller</h4>
+              <p class="text-muted small mb-0">Türkçe (Ana Dil) &amp; İngilizce (B1)</p>
+            </div>
+          </div>
+          <div class="col-6">
+            <div class="stamp-card">
+              <div class="stamp-icon"><i class="bi bi-briefcase"></i></div>
+              <h4 class="h5">Deneyim</h4>
+              <p class="text-muted small mb-0">AIHEXA AR-GE &amp; Gönüllü Çalışmalar</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============== ÖNE ÇIKAN PROJELER ============== -->
+<section>
+  <div class="container">
+    <div class="d-flex flex-wrap justify-content-between align-items-end mb-5 reveal">
+      <div>
+        <div class="eyebrow">Portföy</div>
+        <h2 class="section-title mb-0">Öne Çıkan Projeler</h2>
+      </div>
+      <a href="projeler.html" class="btn btn-outline-secondary rounded-pill mt-3 mt-md-0">Tüm Projeler <i class="bi bi-arrow-right ms-1"></i></a>
+    </div>
+    <div class="row g-4">
+      <div class="col-md-4 reveal">
+        <div class="project-card">
+          <div class="project-thumb"><i class="bi bi-globe2"></i></div>
+          <div class="project-body">
+            <h4>Uluslararası İlişkiler Web Platformu</h4>
+            <p>Güncel dış politika içeriklerinin paylaşıldığı bir bilgi platformu.</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4 reveal">
+        <div class="project-card">
+          <div class="project-thumb"><i class="bi bi-translate"></i></div>
+          <div class="project-body">
+            <h4>İngilizce Öğrenme Uygulaması</h4>
+            <p>Kelime ve dil pratiği için geliştirilen etkileşimli uygulama fikri.</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4 reveal">
+        <div class="project-card">
+          <div class="project-thumb"><i class="bi bi-shield-exclamation"></i></div>
+          <div class="project-body">
+            <h4>TÜBİTAK 2209-A Projesi</h4>
+            <p>Çoklu kriz dinamiklerinin uluslararası ilişkiler bağlamında incelenmesi.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============== CTA ============== -->
+<section class="bg-ink text-center">
+  <div class="container reveal">
+    <div class="eyebrow justify-content-center">Birlikte Çalışalım</div>
+    <h2 class="section-title" style="color:var(--parchment);">Bir proje mi var, yoksa sadece merhaba mı demek istiyorsunuz?</h2>
+    <a href="projeler.html#iletisim" class="btn btn-seal mt-3">İletişime Geçin <i class="bi bi-send ms-1"></i></a>
+  </div>
+</section>
+
+<!-- ============== FOOTER ============== -->
+<footer class="site-footer">
+  <div class="container">
+    <div class="row g-4">
+      <div class="col-lg-4">
+        <h6>Erkan Taş</h6>
+        <p>Siyaset Bilimi ve Uluslararası İlişkiler öğrencisi, web geliştirici adayı.</p>
+        <div class="mt-3">
+          <a href="#" class="social-dot"><i class="bi bi-linkedin"></i></a>
+          <a href="#" class="social-dot"><i class="bi bi-github"></i></a>
+          <a href="#" class="social-dot"><i class="bi bi-instagram"></i></a>
+          <a href="#" class="social-dot"><i class="bi bi-envelope"></i></a>
+        </div>
+      </div>
+      <div class="col-lg-2 col-6">
+        <h6>Sayfalar</h6>
+        <p><a href="index.html">Ana Sayfa</a></p>
+        <p><a href="hakkimda.html">Hakkımda</a></p>
+        <p><a href="projeler.html">Projeler</a></p>
+      </div>
+      <div class="col-lg-2 col-6">
+        <h6>Hesap</h6>
+        <p><a href="login.html">Giriş Yap</a></p>
+        <p><a href="register.html">Kayıt Ol</a></p>
+      </div>
+      <div class="col-lg-4">
+        <h6>İletişim</h6>
+        <p><i class="bi bi-envelope me-2"></i>erkantas@example.com</p>
+        <p><i class="bi bi-geo-alt me-2"></i>Malatya, Türkiye</p>
+      </div>
+    </div>
+    <hr style="border-color:rgba(247,244,236,.15); margin:2rem 0 1.2rem;">
+    <div class="text-center small">© <span id="year"></span> Erkan Taş. Tüm hakları saklıdır.</div>
+  </div>
+</footer>
+
+<button id="scrollTopBtn"><i class="bi bi-arrow-up"></i></button>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="assets/js/auth.js"></script>
+<script src="assets/js/main.js"></script>
+<script>document.getElementById("year").textContent = new Date().getFullYear();</script>
+</body>
+</html>
